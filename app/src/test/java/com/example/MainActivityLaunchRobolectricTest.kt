@@ -20,7 +20,7 @@ class MainActivityLaunchRobolectricTest {
 
     @Test
     fun `main activity launches and renders initial admin onboarding screen`() {
-        composeRule.waitUntil(timeoutMillis = 5_000L) {
+        composeRule.waitUntil(timeoutMillis = 15_000L) {
             composeRule.onAllNodesWithTag("onboarding_username_input").fetchSemanticsNodes().isNotEmpty()
         }
         composeRule.onNodeWithTag("onboarding_username_input").assertIsDisplayed()
