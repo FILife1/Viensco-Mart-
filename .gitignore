@@ -4,6 +4,7 @@
 build/
 /build/
 app/build/
+.build-outputs/
 local.properties
 /local.properties
 .idea/
@@ -14,5 +15,7 @@ local.properties
 .env
 *.jks
 *.keystore
+*.apk
+*.aab
 !/.github/
 !/.github/**
