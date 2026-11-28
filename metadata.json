@@ -1,0 +1,6 @@
+{
+  "name": "Viensco Mart",
+  "description": "100% offline Point-of-Sale and inventory management app for small shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

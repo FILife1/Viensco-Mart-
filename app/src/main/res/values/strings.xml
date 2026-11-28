@@ -1,0 +1,253 @@
+<resources>
+    <string name="app_name">Viensco Mart</string>
+
+    <!-- Notifications & Low Stock Alerts -->
+    <string name="channel_low_stock_name">Low Stock Alerts</string>
+    <string name="channel_low_stock_description">Alerts when product inventory falls below its low-stock threshold.</string>
+    <string name="notif_low_stock_title">Low Stock: %1$s</string>
+    <string name="notif_low_stock_body">Only %1$d left in stock (threshold: %2$d). Tap to restock.</string>
+    <string name="notif_low_stock_summary_title">%1$d products are low on stock</string>
+    <string name="notif_low_stock_summary_body">Review inventory and create restock orders.</string>
+    <string name="action_create_restock_order">Create Restock Order</string>
+    <string name="restock_order_created_note">Auto-created from low-stock alert</string>
+
+    <!-- Audit Log Report Generator -->
+    <string name="audit_report_title">AUDIT LOG REPORT</string>
+    <string name="audit_report_period">Period: %1$s - %2$s</string>
+    <string name="audit_report_generated">Generated: %1$s</string>
+    <string name="audit_report_total_entries">Total Events: %1$d</string>
+    <string name="audit_report_empty">No audit events recorded for this date range.</string>
+    <string name="audit_report_end">*** END OF AUDIT REPORT ***</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_pos">POS</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_sales">Sales</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_staff">Staff</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_lock_session">Lock</string>
+    <string name="cd_app_logo">Viensco Mart icon</string>
+    <string name="cd_lock_session">Lock session</string>
+
+    <!-- Onboarding & Auth -->
+    <string name="onboarding_title">Set Up Admin Account</string>
+    <string name="onboarding_subtitle">Create your shop administrator PIN (at least 6 digits). All data stays offline on this device.</string>
+    <string name="label_username">Username</string>
+    <string name="label_display_name">Full Name</string>
+    <string name="label_admin_pin">Admin PIN (6+ digits)</string>
+    <string name="label_confirm_pin">Confirm PIN</string>
+    <string name="action_create_admin">Create Admin &amp; Continue</string>
+    <string name="pin_lock_title">Viensco Mart Register</string>
+    <string name="pin_lock_subtitle">Select staff profile and enter PIN</string>
+    <string name="pin_lockout_banner">Too many failed attempts. Try again in %1$ds.</string>
+    <string name="action_biometric_unlock">Biometric</string>
+    <string name="action_sign_in">Unlock</string>
+    <string name="action_clear">Clear</string>
+    <string name="cd_backspace">Delete last digit</string>
+    <string name="admin_override_title">Admin Authorization Required</string>
+    <string name="admin_override_subtitle">Enter an Admin PIN or verify with biometrics to authorize: %1$s</string>
+    <string name="action_authorize">Authorize</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Archive</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_open_settings">Open Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">Welcome, %1$s</string>
+    <string name="dashboard_role_admin">Administrator</string>
+    <string name="dashboard_role_sales_rep">Sales Rep</string>
+    <string name="dashboard_today_revenue">Today Revenue</string>
+    <string name="dashboard_today_profit">Gross Profit</string>
+    <string name="dashboard_sales_count">Completed Sales</string>
+    <string name="dashboard_held_carts">Held Carts</string>
+    <string name="dashboard_quick_actions">Quick Actions</string>
+    <string name="dashboard_action_open_pos">New Sale</string>
+    <string name="dashboard_action_scan_barcode">Lookup Barcode</string>
+    <string name="dashboard_action_sales_history">Sales History</string>
+    <string name="dashboard_action_inventory">Manage Stock</string>
+    <string name="dashboard_low_stock_title">Low Stock Alerts (%1$d)</string>
+    <string name="dashboard_low_stock_empty">All active products are above their low-stock thresholds.</string>
+    <string name="dashboard_restock_ordered">Restock Ordered</string>
+    <string name="dashboard_stock_badge">%1$d left (min %2$d)</string>
+    <string name="dashboard_backup_overdue_title">Offline Backup Reminder</string>
+    <string name="dashboard_backup_never">No backup exported yet. Export a ZIP backup in Settings.</string>
+    <string name="dashboard_backup_days_ago">Last backup was %1$d day(s) ago. Export a fresh backup in Settings.</string>
+    <string name="action_go_to_backup">Backup Now</string>
+
+    <!-- Inventory & Global Search -->
+    <string name="inventory_title">Inventory</string>
+    <string name="inventory_global_search_label">Global Inventory Search</string>
+    <string name="inventory_global_search_placeholder">Search products by name or SKU…</string>
+    <string name="inventory_search_results_count">%1$d of %2$d items</string>
+    <string name="inventory_search_filtered_summary">Filtering \"%1$s\" • %2$d matching product(s)</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_scan_barcode">Scan or enter barcode</string>
+    <string name="inventory_tab_products">Products</string>
+    <string name="inventory_tab_restock">Restock Orders</string>
+    <string name="inventory_filter_all">All</string>
+    <string name="inventory_filter_low_stock">Low Stock</string>
+    <string name="inventory_empty_title">No products yet</string>
+    <string name="inventory_empty_body">Tap + Add Product to build your offline catalog.</string>
+    <string name="inventory_empty_search_title">No matching products</string>
+    <string name="inventory_empty_search_body">No items match your current name/SKU query or filters.</string>
+    <string name="action_add_product">Add Product</string>
+    <string name="action_add_supplier">Add Supplier</string>
+    <string name="action_stock_in">Stock In</string>
+    <string name="action_adjust_stock">Adjust</string>
+    <string name="action_movements">History</string>
+    <string name="action_edit">Edit</string>
+    <string name="label_product_name">Product Name</string>
+    <string name="label_sku">SKU</string>
+    <string name="label_barcode">Barcode (optional)</string>
+    <string name="label_category">Category</string>
+    <string name="label_selling_price">Selling Price</string>
+    <string name="label_cost_price">Unit Cost</string>
+    <string name="label_opening_stock">Opening Stock Qty</string>
+    <string name="label_low_stock_threshold">Low Stock Threshold</string>
+    <string name="action_pick_photo">Choose Photo</string>
+    <string name="action_remove_photo">Remove Photo</string>
+    <string name="cd_product_photo">Product photo</string>
+    <string name="label_quantity_added">Quantity Added</string>
+    <string name="label_supplier_optional">Supplier (optional)</string>
+    <string name="label_add_to_payable">Add cost to Supplier Payable balance</string>
+    <string name="label_notes">Notes</string>
+    <string name="label_quantity_delta">Stock Change (+/-)</string>
+    <string name="label_reason">Reason</string>
+    <string name="label_supplier_name">Supplier Name</string>
+    <string name="label_phone">Phone (optional)</string>
+    <string name="restock_orders_empty">No restock orders yet. Low-stock alerts can create one in a single tap.</string>
+    <string name="action_mark_ordered">Mark Ordered</string>
+    <string name="action_mark_received">Mark Received</string>
+    <string name="action_cancel_order">Cancel</string>
+    <string name="stock_movements_title">Stock Movements</string>
+    <string name="stock_movements_empty">No stock movements recorded for this product.</string>
+
+    <!-- POS & Sales History -->
+    <string name="pos_tab_catalog">Catalog</string>
+    <string name="pos_tab_cart">Cart (%1$d)</string>
+    <string name="pos_search_placeholder">Search name, SKU, barcode, category…</string>
+    <string name="pos_empty_catalog">No products available for sale.</string>
+    <string name="pos_empty_cart">Cart is empty. Tap a product or scan a barcode to add items.</string>
+    <string name="pos_cart_discount">Cart Discount</string>
+    <string name="pos_subtotal">Subtotal</string>
+    <string name="pos_discounts">Discounts</string>
+    <string name="pos_tax">Tax</string>
+    <string name="pos_total">Total</string>
+    <string name="pos_change_due">Change Due</string>
+    <string name="pos_paid_amount">Amount Paid</string>
+    <string name="pos_customer">Customer</string>
+    <string name="pos_walk_in_customer">Walk-in Customer</string>
+    <string name="action_add_customer">+ Customer</string>
+    <string name="action_hold_cart">Hold</string>
+    <string name="action_held_carts">Held (%1$d)</string>
+    <string name="action_checkout">Complete Sale</string>
+    <string name="action_clear_cart">Clear</string>
+    <string name="action_resume">Resume</string>
+    <string name="label_hold_label">Cart Label (e.g., Counter 2)</string>
+    <string name="label_customer_name">Customer Name</string>
+    <string name="label_item_discount">Item Discount</string>
+    <string name="receipt_title">Sale Receipt</string>
+    <string name="invoice_title">Credit Invoice</string>
+    <string name="restock_invoice_title">Restock Purchase Invoice</string>
+    <string name="action_share_receipt">Share Receipt</string>
+    <string name="action_print_receipt">Print ESC/POS</string>
+    <string name="action_view_invoice">Invoice</string>
+    <string name="action_new_sale">New Sale</string>
+    <string name="sales_history_title">Sales History</string>
+    <string name="sales_history_empty">No sales recorded yet.</string>
+    <string name="action_reprint">Reprint / Share</string>
+    <string name="action_void">Void Sale</string>
+    <string name="action_refund">Refund Sale</string>
+    <string name="label_authorized_signature">Authorized Signature</string>
+    <string name="label_customer_signature">Customer Signature</string>
+    <string name="cd_authorized_signature">Authorized shop signature</string>
+
+    <!-- Accounts -->
+    <string name="accounts_title">Accounts &amp; Reports</string>
+    <string name="accounts_tab_overview">Overview</string>
+    <string name="accounts_tab_balances">Credit &amp; Cash</string>
+    <string name="accounts_tab_audit">Audit Logs</string>
+    <string name="period_today">Today</string>
+    <string name="period_this_month">This Month</string>
+    <string name="accounts_revenue">Revenue</string>
+    <string name="accounts_cogs">COGS</string>
+    <string name="accounts_gross_profit">Gross Profit</string>
+    <string name="accounts_net_profit">Net Profit</string>
+    <string name="accounts_top_sellers">Top Sellers</string>
+    <string name="accounts_ledger">Income &amp; Expenses</string>
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_add_income">Add Income</string>
+    <string name="accounts_receivables">Customer Receivables</string>
+    <string name="accounts_payables">Supplier Payables</string>
+    <string name="action_record_payment">Record Payment</string>
+    <string name="accounts_eod_cash">End-of-Day Cash Reconciliation</string>
+    <string name="action_close_drawer">Close Cash Drawer</string>
+    <string name="label_opening_float">Opening Float</string>
+    <string name="label_counted_cash">Counted Cash in Drawer</string>
+    <string name="action_generate_audit_report">Generate 58/80mm Report</string>
+    <string name="audit_logs_empty">No audit log events in this period.</string>
+
+    <!-- Staff -->
+    <string name="staff_title">Staff Management</string>
+    <string name="action_add_staff">Add Sales Rep</string>
+    <string name="staff_reset_pin">Reset PIN</string>
+    <string name="staff_active_label">Active</string>
+    <string name="staff_disabled_label">Disabled</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Store Settings</string>
+    <string name="settings_store_profile">Store Profile &amp; Currency</string>
+    <string name="label_store_name">Store Name</string>
+    <string name="label_store_address">Address</string>
+    <string name="label_store_phone">Phone</string>
+    <string name="label_currency_code">Currency Code (e.g., USD)</string>
+    <string name="label_currency_symbol">Symbol (e.g., $)</string>
+    <string name="label_minor_digits">Decimal Places (0-3)</string>
+    <string name="label_tax_percent">Tax Rate (%)</string>
+    <string name="settings_receipt_section">Receipt &amp; Printer</string>
+    <string name="label_receipt_header">Receipt Header</string>
+    <string name="label_receipt_footer">Receipt Footer</string>
+    <string name="label_include_signature">Include Authorized Signature on Receipts &amp; Invoices</string>
+    <string name="label_signature_caption">Signatory Caption</string>
+    <string name="label_printer_name">Paired Printer Name</string>
+    <string name="label_printer_address">Printer MAC Address</string>
+    <string name="printer_not_connected">No Bluetooth printer configured. Receipts fall back to Share / Save PDF or Image.</string>
+    <string name="action_check_bluetooth_permission">Check Bluetooth Permission</string>
+    <string name="action_scan_printers">Load Paired Printers</string>
+    <string name="action_test_print">Test Print</string>
+    <string name="settings_security_section">Security &amp; Auto-Lock</string>
+    <string name="label_auto_lock_minutes">Auto-lock idle timeout (minutes)</string>
+    <string name="settings_backup_section">Offline Backup &amp; Restore</string>
+    <string name="label_backup_passphrase">Optional Backup Passphrase</string>
+    <string name="action_export_backup">Export ZIP Backup</string>
+    <string name="action_import_backup">Restore from ZIP</string>
+    <string name="backup_restore_warning">Restoring replaces the active shop database and product photos cleanly.</string>
+
+    <!-- CameraX, Photos, Mode Switching, & Receipt Exports -->
+    <string name="action_take_photo">Camera Photo</string>
+    <string name="action_capture_photo">Capture</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_share_image">Share Image</string>
+    <string name="action_switch_to_sales">Sales Mode</string>
+    <string name="action_switch_to_admin">Admin Access</string>
+    <string name="dialog_switch_sales_title">Switch to Sales Rep Mode</string>
+    <string name="dialog_no_sales_rep">No active Sales Rep account found. Create one in Staff first.</string>
+    <string name="barcode_dialog_title">Scan or Enter Barcode</string>
+    <string name="barcode_manual_label">Enter or scan barcode</string>
+    <string name="camera_permission_needed">Camera permission needed to scan barcodes or take product photos. Grant access or enter manually.</string>
+    <string name="camera_permission_granted">Point camera at a barcode or enter manually below.</string>
+    <string name="cd_toggle_torch">Toggle camera flashlight</string>
+
+    <!-- General & Errors -->
+    <string name="error_insufficient_stock">Insufficient stock for %1$s (available: %2$d, requested: %3$d).</string>
+    <string name="error_product_not_found">Product not found or deleted.</string>
+    <string name="error_sale_not_found">Sale record not found.</string>
+    <string name="error_sale_already_reversed">This sale has already been voided or refunded.</string>
+    <string name="error_customer_required_for_credit">Please select a customer for credit sales.</string>
+    <string name="error_invalid_payment_amount">Paid amount cannot be less than the total due for cash sales.</string>
+    <string name="error_admin_required">Admin authorization is required for this action.</string>
+</resources>
